@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mailchimp - Actividad 1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Graphik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background-color: #ffe01b;
+        }
+
+        .header {
+            background-color: #f6f0e4;
+            padding: 15px 40px;
+            font-size: 14px;
+            color: #241c15;
+        }
+
+        .hero-section {
+            background-color: #ffe01b;
+            padding: 80px 40px 100px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .content {
+            flex: 1;
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 52px;
+            font-weight: 700;
+            color: #241c15;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            font-family: Georgia, serif;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #241c15;
+            line-height: 1.6;
+            margin-bottom: 35px;
+            max-width: 400px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background-color: #007c89;
+            color: white;
+            border-color: #007c89;
+        }
+
+        .btn-primary:hover {
+            background-color: #006570;
+            border-color: #006570;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #241c15;
+            border-color: #241c15;
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+
+        .illustration {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .illustration-placeholder {
+            width: 450px;
+            height: 300px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #ffe01b 100%);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .illustration-content {
+            width: 380px;
+            height: 240px;
+            background-color: #e8f4f8;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mockup-screen {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 120px;
+            height: 200px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .footer {
+            background-color: #c4def1;
+            padding: 20px 40px;
+            text-align: center;
+            font-size: 13px;
+            color: #241c15;
+            line-height: 1.5;
+        }
+
+        .footer a {
+            color: #007c89;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .content {
+                margin-bottom: 40px;
+            }
+
+            .cta-buttons {
+                justify-content: center;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    Actividad 1
+</div>
+
+<section class="hero-section">
+    <div class="content">
+        <h1>Ponte manos a la obra y aumenta las ventas</h1>
+        <p class="description">
+            Consigue que tus clientes interactúen y haz crecer tu negocio con la plataforma de marketing avanzada pero fácil de usar de Mailchimp.
+        </p>
+        <div class="cta-buttons">
+            <a href="#" class="btn btn-primary">Suscríbete</a>
+            <a href="#" class="btn btn-secondary">Comparar planes</a>
+        </div>
+    </div>
+
+    <div class="illustration">
+        <div class="illustration-placeholder">
+            <div class="illustration-content">
+                <div class="mockup-screen"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    Mailchimp ha sido adquirida por Intuit. Nuestro cofundador y CEO compartió la noticia con nuestros clientes. Léela <a href="#">aquí en inglés</a>.
+</footer>
+</body>
+</html>
